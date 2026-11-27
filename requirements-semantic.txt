@@ -1,0 +1,2 @@
+# Optional. Install separately, then set SPECGUARD_EMBEDDING_PATH to a local multilingual E5 model directory.
+sentence-transformers>=3.0,<6

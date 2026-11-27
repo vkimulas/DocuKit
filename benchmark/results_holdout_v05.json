@@ -1,0 +1,135 @@
+{
+  "scope": "Synthetic targeted binary checks only; unlabelled findings not scored. Not independent evaluation.",
+  "counts": {
+    "TP": 6,
+    "FP": 0,
+    "FN": 0,
+    "TN": 6
+  },
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "rows": [
+    {
+      "case": "H01",
+      "category": "contradiction",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-025"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H02",
+      "category": "contradiction",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H03",
+      "category": "contradiction",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-026"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H04",
+      "category": "ambiguity",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-014"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H05",
+      "category": "ambiguity",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H06",
+      "category": "domain:idempotency",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-027"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H07",
+      "category": "domain:idempotency",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H08",
+      "category": "contradiction",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H09",
+      "category": "incomplete",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-014"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H10",
+      "category": "contradiction",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H11",
+      "category": "domain:encryption",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-016"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "H12",
+      "category": "domain:encryption",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    }
+  ]
+}

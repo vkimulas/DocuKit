@@ -1,0 +1,18 @@
+[
+ {"id":"ambiguous-speed","text":"# Функциональные требования\n- Система должна быстро выполнять перевод.","checks":[{"category":"ambiguity","present":true,"anchor":"быстро"}]},
+ {"id":"measurable-speed","text":"# Функциональные требования\n- Система должна выполнять перевод за 2 секунды.","checks":[{"category":"ambiguity","present":false,"anchor":"перевод"}]},
+ {"id":"conflicting-access","text":"# Функциональные требования\n- Оператор может удалять историю операций.\n- Оператор не может удалять историю операций.","checks":[{"category":"contradiction","present":true,"anchor":"Оператор"}]},
+ {"id":"separate-roles","text":"# Функциональные требования\n- Администратор может удалять историю операций.\n- Оператор не может удалять историю операций.","checks":[{"category":"contradiction","present":false,"anchor":"историю операций"}]},
+ {"id":"compatible-bounds","text":"# Нефункциональные требования\n- Время отклика не более 2 сек.\n- Время отклика не более 500 мс.","checks":[{"category":"contradiction","present":false,"anchor":"Время отклика"}]},
+ {"id":"conflicting-exact-values","text":"# Нефункциональные требования\n- Время отклика 2 сек.\n- Время отклика 500 мс.","checks":[{"category":"contradiction","present":true,"anchor":"Время отклика"}]},
+ {"id":"missing-storage-encryption","text":"# Информационная безопасность\n- Система должна использовать TLS 1.3 для передачи данных.","checks":[{"category":"domain:encryption","present":true}]},
+ {"id":"both-encryption-modes","text":"# Информационная безопасность\n- Система должна использовать TLS 1.3 для передачи данных и AES-256 при хранении.","checks":[{"category":"domain:encryption","present":false}]},
+ {"id":"payment-retry-missing","text":"# Функциональные требования\n- Система должна выполнять платежи.\n- При ошибке система должна повторить запрос.","checks":[{"category":"domain:idempotency","present":true}]},
+ {"id":"payment-retry-defined","text":"# Функциональные требования\n- Система должна выполнять платежи с ключом идемпотентности: повторный запрос не приводит к повторному списанию.","checks":[{"category":"domain:idempotency","present":false}]},
+ {"id":"false-resolution-marker","text":"# Функциональные требования\n- Система должна быстро выполнять перевод (уточнено: да).","checks":[{"category":"ambiguity","present":true,"anchor":"быстро"}]},
+ {"id":"unrelated-project","text":"# Функциональные требования\n- Система должна показывать расписание лекций.","checks":[{"category":"domain:idempotency","present":false}]},
+ {"id":"negated-security","text":"# Информационная безопасность\n- Шифрование не предусмотрено.","checks":[{"category":"domain:encryption","present":true}]},
+ {"id":"ambiguous-usability","text":"# Функциональные требования\n- Система должна иметь удобный интерфейс.","checks":[{"category":"ambiguity","present":true,"anchor":"удобный"}]},
+ {"id":"different-conditions","text":"# Нефункциональные требования\n- Время отклика 2 сек. для отчёта.\n- Время отклика 500 мс. для входа.","checks":[{"category":"contradiction","present":false,"anchor":"Время отклика"}]},
+ {"id":"incompatible-bounds","text":"# Нефункциональные требования\n- Время отклика не более 500 мс.\n- Время отклика не менее 2 сек.","checks":[{"category":"contradiction","present":true,"anchor":"Время отклика"}]}
+]

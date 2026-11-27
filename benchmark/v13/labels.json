@@ -1,0 +1,392 @@
+{
+  "_note": "Эталонные дефекты. Документы и разметка подготовлены авторами агента (не независимый набор). anchors — фрагменты текста, которые должны входить в цитаты найденного замечания; kind — допустимый тип.",
+  "kinds": {
+    "contradiction": [
+      "contradiction",
+      "interface_semantics",
+      "unresolved_rule_precedence"
+    ],
+    "vague": [
+      "ambiguity",
+      "not_verifiable"
+    ],
+    "open_list": [
+      "incomplete",
+      "ambiguity"
+    ],
+    "incomplete": [
+      "incomplete"
+    ],
+    "ambiguity": [
+      "ambiguity",
+      "contradiction",
+      "incomplete",
+      "unresolved_rule_precedence"
+    ],
+    "atomic": [
+      "not_atomic"
+    ]
+  },
+  "cases": [
+    {
+      "doc": "docs/cardalerts.md",
+      "defects": [
+        {
+          "id": "D1",
+          "kind": "contradiction",
+          "anchors": [
+            "от 5 000 до 500 000",
+            "1 000–500 000"
+          ]
+        },
+        {
+          "id": "D2",
+          "kind": "contradiction",
+          "anchors": [
+            "по дате совершения покупки",
+            "в расходах февраля"
+          ]
+        },
+        {
+          "id": "D3",
+          "kind": "vague",
+          "anchors": [
+            "быстро пересчитывать"
+          ]
+        },
+        {
+          "id": "D4",
+          "kind": "open_list",
+          "anchors": [
+            "и т. д"
+          ]
+        },
+        {
+          "id": "D5",
+          "kind": "contradiction",
+          "anchors": [
+            "не более одного уведомления",
+            "даже если в этом месяце"
+          ]
+        }
+      ]
+    },
+    {
+      "doc": "docs/library_loans.md",
+      "defects": [
+        {
+          "id": "L1",
+          "kind": "contradiction",
+          "anchors": [
+            "от 1 до 30 дней",
+            "1–14 дней"
+          ]
+        },
+        {
+          "id": "L2",
+          "kind": "contradiction",
+          "anchors": [
+            "не более двух раз",
+            "независимо от числа"
+          ]
+        },
+        {
+          "id": "L3",
+          "kind": "contradiction",
+          "anchors": [
+            "по дате возврата",
+            "учитываются в апреле"
+          ]
+        },
+        {
+          "id": "L4",
+          "kind": "vague",
+          "anchors": [
+            "удобным"
+          ]
+        },
+        {
+          "id": "L5",
+          "kind": "open_list",
+          "anchors": [
+            "и т.п"
+          ]
+        }
+      ]
+    },
+    {
+      "doc": "docs/library_loans_clean.md",
+      "defects": []
+    },
+    {
+      "doc": "docs/clinic_booking.md",
+      "defects": [
+        {
+          "id": "C1",
+          "kind": "contradiction",
+          "anchors": [
+            "от 15 до 60 минут",
+            "15–90 минут"
+          ]
+        },
+        {
+          "id": "C2",
+          "kind": "contradiction",
+          "anchors": [
+            "не более одной активной записи",
+            "даже если у пациента"
+          ]
+        },
+        {
+          "id": "C3",
+          "kind": "vague",
+          "anchors": [
+            "оперативно"
+          ]
+        }
+      ]
+    },
+    {
+      "doc": "docs/clinic_booking_clean.md",
+      "defects": []
+    },
+    {
+      "doc": "docs/payments_clean.md",
+      "defects": []
+    },
+    {
+      "doc": "external/organizers_requirements.md",
+      "optional": true,
+      "defects": [
+        {
+          "id": "O1",
+          "kind": "contradiction",
+          "anchors": [
+            "rest type",
+            "заменить настройку"
+          ]
+        },
+        {
+          "id": "O2",
+          "kind": "ambiguity",
+          "anchors": [
+            "200 или 201",
+            "проверьте сумму"
+          ]
+        },
+        {
+          "id": "O3",
+          "kind": "contradiction",
+          "anchors": [
+            "403.",
+            "возвращается 404"
+          ]
+        },
+        {
+          "id": "O4",
+          "kind": "contradiction",
+          "anchors": [
+            "максимум один такой push",
+            "независимо от истории"
+          ]
+        },
+        {
+          "id": "O5",
+          "kind": "contradiction",
+          "anchors": [
+            "по дате совершения покупки",
+            "февральский счётчик"
+          ]
+        },
+        {
+          "id": "O6",
+          "kind": "incomplete",
+          "anchors": [
+            "заполняются тестировщиками"
+          ]
+        },
+        {
+          "id": "O7",
+          "kind": "contradiction",
+          "anchors": [
+            "amount",
+            "integer",
+            "string"
+          ]
+        },
+        {
+          "id": "O8",
+          "kind": "contradiction",
+          "anchors": [
+            "enabled",
+            "integer",
+            "string"
+          ]
+        },
+        {
+          "id": "O9",
+          "kind": "ambiguity",
+          "anchors": [
+            "тиынах",
+            "тенге"
+          ]
+        },
+        {
+          "id": "O10",
+          "kind": "incomplete",
+          "anchors": [
+            "или 201"
+          ]
+        },
+        {
+          "id": "O11",
+          "kind": "incomplete",
+          "anchors": [
+            "возвращается 404"
+          ]
+        },
+        {
+          "id": "O12",
+          "kind": "ambiguity",
+          "anchors": [
+            "сохранение порога",
+            "чтение порога"
+          ]
+        },
+        {
+          "id": "O13",
+          "kind": "incomplete",
+          "anchors": [
+            "читает и сохраняет настройки"
+          ]
+        },
+        {
+          "id": "O14",
+          "kind": "ambiguity",
+          "anchors": [
+            "ответ в случае успешного выполнения"
+          ]
+        },
+        {
+          "id": "O15",
+          "kind": "incomplete",
+          "anchors": [
+            "prod:"
+          ]
+        },
+        {
+          "id": "O16",
+          "kind": "incomplete",
+          "anchors": [
+            "swagger"
+          ]
+        },
+        {
+          "id": "O17",
+          "kind": "atomic",
+          "anchors": [
+            "при ошибке ввода сообщение появляется под полем"
+          ]
+        }
+      ]
+    },
+    {
+      "doc": "holdout/insurance_claims.md",
+      "holdout": true,
+      "defects": [
+        {
+          "id": "I1",
+          "kind": "contradiction",
+          "anchors": [
+            "максимум 300 000",
+            "2 000–250 000"
+          ]
+        },
+        {
+          "id": "I2",
+          "kind": "contradiction",
+          "anchors": [
+            "не допускается более трёх",
+            "в любом случае"
+          ]
+        },
+        {
+          "id": "I3",
+          "kind": "contradiction",
+          "anchors": [
+            "по дате подачи",
+            "в лимите января"
+          ]
+        },
+        {
+          "id": "I4",
+          "kind": "vague",
+          "anchors": [
+            "в разумные сроки"
+          ]
+        },
+        {
+          "id": "I5",
+          "kind": "open_list",
+          "anchors": [
+            "и прочие документы"
+          ]
+        }
+      ]
+    },
+    {
+      "doc": "holdout/insurance_claims_clean.md",
+      "holdout": true,
+      "defects": []
+    },
+    {
+      "doc": "docs/scope_negatives.md",
+      "defects": [],
+      "note": "v0.14 negatives: deposit vs withdrawal, individuals vs legal entities, currencies, notification categories, declared exception"
+    },
+    {
+      "doc": "holdout/fitness_membership.md",
+      "holdout": true,
+      "note": "v0.14 holdout, written after the code changes, run once without tuning",
+      "defects": [
+        {
+          "id": "F1",
+          "kind": "contradiction",
+          "anchors": [
+            "не чаще двух раз",
+            "в любом случае"
+          ]
+        },
+        {
+          "id": "F2",
+          "kind": "contradiction",
+          "anchors": [
+            "от 7 до 60",
+            "7–90"
+          ]
+        },
+        {
+          "id": "F3",
+          "kind": "ambiguity",
+          "anchors": [
+            "удобно"
+          ]
+        },
+        {
+          "id": "F4",
+          "kind": "incomplete",
+          "anchors": [
+            "и т. п"
+          ]
+        },
+        {
+          "id": "F5",
+          "kind": "ambiguity",
+          "anchors": [
+            "считая с даты окончания"
+          ]
+        }
+      ]
+    }
+  ]
+}

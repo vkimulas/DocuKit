@@ -1,0 +1,177 @@
+{
+  "scope": "Synthetic targeted binary checks only; unlabelled findings not scored. Not independent evaluation.",
+  "counts": {
+    "TP": 9,
+    "FP": 0,
+    "FN": 0,
+    "TN": 7
+  },
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "rows": [
+    {
+      "case": "ambiguous-speed",
+      "category": "ambiguity",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-014"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "measurable-speed",
+      "category": "ambiguity",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "conflicting-access",
+      "category": "contradiction",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-025"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "separate-roles",
+      "category": "contradiction",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "compatible-bounds",
+      "category": "contradiction",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "conflicting-exact-values",
+      "category": "contradiction",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-025"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "missing-storage-encryption",
+      "category": "domain:encryption",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-016"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "both-encryption-modes",
+      "category": "domain:encryption",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "payment-retry-missing",
+      "category": "domain:idempotency",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-027"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "payment-retry-defined",
+      "category": "domain:idempotency",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "false-resolution-marker",
+      "category": "ambiguity",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-014"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "unrelated-project",
+      "category": "domain:idempotency",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "negated-security",
+      "category": "domain:encryption",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-016"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "ambiguous-usability",
+      "category": "ambiguity",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-014"
+      ],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "different-conditions",
+      "category": "contradiction",
+      "expected": false,
+      "predicted": false,
+      "result": "TN",
+      "matches": [],
+      "mode": "offline (rules)"
+    },
+    {
+      "case": "incompatible-bounds",
+      "category": "contradiction",
+      "expected": true,
+      "predicted": true,
+      "result": "TP",
+      "matches": [
+        "ISS-025"
+      ],
+      "mode": "offline (rules)"
+    }
+  ]
+}

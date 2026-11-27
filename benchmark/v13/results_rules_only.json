@@ -1,0 +1,149 @@
+{
+  "mode": "rules-only",
+  "precision": 1.0,
+  "recall": 0.829,
+  "f1": 0.906,
+  "totals": {
+    "tp": 29,
+    "fp": 0,
+    "fn": 6,
+    "tokens": 0,
+    "seconds": 0.31
+  },
+  "cases": [
+    {
+      "doc": "docs/cardalerts.md",
+      "labels": 5,
+      "tp": 5,
+      "fn": [],
+      "fp": [],
+      "findings": 5,
+      "coverage": "0/21",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.06,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "docs/library_loans.md",
+      "labels": 5,
+      "tp": 5,
+      "fn": [],
+      "fp": [],
+      "findings": 5,
+      "coverage": "0/10",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "docs/library_loans_clean.md",
+      "labels": 0,
+      "tp": 0,
+      "fn": [],
+      "fp": [],
+      "findings": 0,
+      "coverage": "0/10",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "docs/clinic_booking.md",
+      "labels": 3,
+      "tp": 3,
+      "fn": [],
+      "fp": [],
+      "findings": 3,
+      "coverage": "0/7",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "docs/clinic_booking_clean.md",
+      "labels": 0,
+      "tp": 0,
+      "fn": [],
+      "fp": [],
+      "findings": 0,
+      "coverage": "0/7",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "docs/payments_clean.md",
+      "labels": 0,
+      "tp": 0,
+      "fn": [],
+      "fp": [],
+      "findings": 0,
+      "coverage": "0/8",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "external/organizers_requirements.md",
+      "labels": 17,
+      "tp": 15,
+      "fn": [
+        "O12",
+        "O13"
+      ],
+      "fp": [],
+      "findings": 15,
+      "coverage": "0/57",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.17,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "holdout/insurance_claims.md",
+      "labels": 5,
+      "tp": 1,
+      "fn": [
+        "I1",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "fp": [],
+      "findings": 1,
+      "coverage": "0/8",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    },
+    {
+      "doc": "holdout/insurance_claims_clean.md",
+      "labels": 0,
+      "tp": 0,
+      "fn": [],
+      "fp": [],
+      "findings": 0,
+      "coverage": "0/8",
+      "decision": "INCONCLUSIVE",
+      "tokens": 0,
+      "calls": 0,
+      "seconds": 0.01,
+      "mode": "offline (rules)"
+    }
+  ]
+}

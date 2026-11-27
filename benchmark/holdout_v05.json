@@ -1,0 +1,14 @@
+[
+ {"id":"H01","text":"# Функции\n- Менеджер может архивировать карточку клиента.\n- Менеджер не может архивировать карточку клиента.","checks":[{"category":"contradiction","present":true}]},
+ {"id":"H02","text":"# Метрики\n- Время отклика не более 800 мс для поиска.\n- Время отклика не более 1 секунды для поиска.","checks":[{"category":"contradiction","present":false}]},
+ {"id":"H03","text":"# Метрики\n- Время отклика не более 100 мс.\n- Время отклика не менее 2 секунд.","checks":[{"category":"contradiction","present":true}]},
+ {"id":"H04","text":"# Функции\n- Клиент должен удобно просматривать выписку.","checks":[{"category":"ambiguity","present":true}]},
+ {"id":"H05","text":"# Функции\n- Система должна отправлять уведомление по электронной почте.","checks":[{"category":"ambiguity","present":false}]},
+ {"id":"H06","text":"# Функции\n- Система должна выполнять платежи.\n- Система должна повторять запрос при сетевом сбое.","checks":[{"category":"domain:idempotency","present":true}]},
+ {"id":"H07","text":"# Функции\n- Система должна вести расписание консультаций.","checks":[{"category":"domain:idempotency","present":false}]},
+ {"id":"H08","text":"# Функции\n- Клиент может просматривать свою историю операций.\n- Администратор не может просматривать историю операций клиентов.","checks":[{"category":"contradiction","present":false}]},
+ {"id":"H09","text":"# Функции\n- Система должна поддерживать экспорт и т.д.","checks":[{"category":"incomplete","present":true}]},
+ {"id":"H10","text":"# Метрики\n- Время отклика должно быть 200 мс при авторизации.\n- Время отклика должно быть 2 секунды при выгрузке отчёта.","checks":[{"category":"contradiction","present":false}]},
+ {"id":"H11","text":"# Функции\n- Система должна хранить данные клиента в базе.\n- Система должна применять TLS 1.3 при передаче.","checks":[{"category":"domain:encryption","present":true}]},
+ {"id":"H12","text":"# Функции\n- Система должна защищать данные при передаче TLS 1.3 и при хранении AES-256.","checks":[{"category":"domain:encryption","present":false}]}
+]

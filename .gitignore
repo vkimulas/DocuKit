@@ -1,0 +1,35 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+report.md
+improved_tz.md
+*.json
+!samples/*.json
+.venv/
+
+!profile.json
+!benchmark/*.json
+!benchmark/**/*.json
+data/
+*.sqlite3*
+
+output/
+.env.*
+!.env.example
+*.log
+
+# Contest input and generated deliverables (keep outside source repository)
+input.pdf
+input.md
+input/
+report*.md
+review*.html
+
+# Документ организаторов для бенчмарка: хранить локально, не публиковать
+benchmark/v13/external/
+
+# Выданный документ требований (сдаётся рядом со ссылкой на репозиторий, а не в нём)
+/requirements.md
+/requirements.pdf
+/requirements.docx
